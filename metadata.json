@@ -1,0 +1,8 @@
+{
+  "name": "School Checklist Maker",
+  "description": "Customize headers, layout, checklist items & print themes for 100% vector printable school checklists and memos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
